@@ -1,14 +1,16 @@
 # GIS Projects
 A list of GIS-related projects I've worked on.
 
-
 ## MS Geographic Information Science - San Jose State University
 *During my time as a graduate student at SJSU, I worked on many class projects that expanded my learning of GIS analysis.*
 
-### [IN PROGRESS] Third Space Deserts and Their Impact on Disciplinary Events in San Jose High Schools | Aug '25 - Present
-- My capstone project has me utilizing datasets from Open Data San Jose, East Side Union High School District (ESUHSD), and self-curated datasets to evaluate how disciplinary events that are reported in the ESUHSD could be influenced by third space deserts.
+### The Kids Aren't Alright: Third Places and Teen Behavior In San Jose, CA | Aug '25 - May '26
+![District Overview](/imgs/districtOverview.png)
+- My capstone project utilizes datasets from Open Data San Jose, East Side Union High School District (ESUHSD), and in-person field collection data to evaluate where third places are in relation to disciplinary events that are reported in the ESUHSD.
 - I have taken advantage of **open-source GIS tools** in addition to **ArcGIS Pro** to perform analysis, including determining travel areas to create 15 minute walkable zones around each school
 - I am also utilizing **Survey123** to conduct field surveys around the schools with the least and most disciplinary events.
+- Access the web application for an interactive visualization: https://tinyurl.com/ThirdPlacesAndTeenBehavior
+- Access to the research paper: (coming soon)
 
 ### Assessing Public Transit Access to Schools in Low-Income San José Neighborhoods | Oct '25 - Dec '25
 ![City Wide Comparison](/imgs/cityWide.png)
